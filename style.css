@@ -1,0 +1,282 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f6f7f8;
+  color: #1c1c1c;
+}
+
+.topbar {
+  background: #0f4d2a;
+  color: #fff;
+  text-align: center;
+  font-size: 12px;
+  padding: 6px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding: 14px 5%;
+  background: #fff;
+  border-bottom: 1px solid #e3e5e8;
+  position: sticky;
+  top: 0;
+  z-index: 5;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: 700;
+  color: #0f4d2a;
+}
+
+nav {
+  display: flex;
+  gap: 22px;
+}
+
+nav a,
+.cart-link {
+  text-decoration: none;
+  color: #333;
+  font-size: 14px;
+}
+
+.cart-link {
+  font-weight: 700;
+}
+
+nav a:hover,
+.cart-link:hover {
+  color: #0f4d2a;
+}
+
+.hero {
+  margin: 20px 5%;
+  border-radius: 12px;
+  background: linear-gradient(120deg, #f6dfd2, #e8dff7);
+  padding: 60px 6%;
+  min-height: 200px;
+  display: flex;
+  align-items: center;
+}
+
+.hero h1 {
+  font-size: 34px;
+  max-width: 420px;
+  margin-bottom: 22px;
+  line-height: 1.2;
+}
+
+main {
+  padding: 0 5% 30px;
+}
+
+h2 {
+  margin: 24px 0 16px;
+  font-size: 22px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid #e3e5e8;
+  border-radius: 10px;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  transition: box-shadow 0.2s;
+}
+
+.card:hover {
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+}
+
+.card img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 12px 0 4px;
+}
+
+.price {
+  font-weight: 700;
+  color: #0f4d2a;
+}
+
+.desc {
+  font-size: 12px;
+  color: #777;
+  margin-bottom: 12px;
+  flex: 1;
+}
+
+.btn {
+  border: 1px solid #0f4d2a;
+  background: #fff;
+  color: #0f4d2a;
+  padding: 9px 18px;
+  border-radius: 20px;
+  font-size: 13px;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-block;
+  text-align: center;
+}
+
+.btn:hover,
+.btn.dark {
+  background: #0f4d2a;
+  color: #fff;
+}
+
+.btn.dark:hover {
+  background: #0b3a20;
+}
+
+#cart {
+  background: #fff;
+  border: 1px solid #e3e5e8;
+  border-radius: 10px;
+  padding: 20px;
+  margin-top: 30px;
+}
+
+#cart h2 {
+  margin-top: 0;
+}
+
+#cart-items {
+  list-style: none;
+}
+
+#cart-items li {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 10px 0;
+  border-bottom: 1px solid #eee;
+}
+
+#cart-items li img {
+  width: 56px;
+  height: 44px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.name {
+  flex: 1;
+  font-weight: 700;
+}
+
+.qty {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.qty button {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  border: 1px solid #bbb;
+  background: #fff;
+  cursor: pointer;
+}
+
+.qty button:hover {
+  background: #eee;
+}
+
+.sub {
+  width: 70px;
+  text-align: right;
+}
+
+.remove {
+  background: #c0392b;
+  color: #fff;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.remove:hover {
+  background: #962d22;
+}
+
+.total {
+  text-align: right;
+  font-size: 22px;
+  font-weight: 700;
+  color: #0f4d2a;
+  margin-top: 16px;
+}
+
+/* Contact section */
+#contact{background:#fff;border:1px solid #e3e5e8;border-radius:10px;padding:20px;margin-top:30px;text-align:center}
+#contact h2{margin-top:0;color:#0f4d2a}
+.contact-msg{font-size:15px;color:#555;line-height:1.6}
+
+.contact-list{list-style:none;margin-top:14px;display:flex;justify-content:center;flex-wrap:wrap;gap:12px 32px}
+.contact-list li{font-size:14px;color:#333}
+.contact-list a{color:#0f4d2a;font-weight:700;text-decoration:none}
+.contact-list a:hover{text-decoration:underline}
+
+footer {
+  background: #0f4d2a;
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+  font-size: 13px;
+}
+
+@media (max-width: 900px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 560px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero h1 {
+    font-size: 24px;
+  }
+
+  nav {
+    display: none;
+  }
+
+  #cart-items li {
+    flex-wrap: wrap;
+  }
+}

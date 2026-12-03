@@ -1,80 +1,183 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Shopcart - Mini Online Shopping Website</title>
-<link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shopcart - Mini Online Shopping Website</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="topbar">Free delivery on orders over $50 &middot; Shop Now</div>
 
-<header class="header">
-  <div class="logo">&#128722; Shopcart</div>
-  <nav><a href="#products">Products</a><a href="#cart">Cart</a><a href="#footer">Contact</a></nav>
-  <a href="#cart" class="cart-link">Cart (<span id="cart-count">0</span>)</a>
-</header>
-
-<section class="hero">
-  <div>
-    <h1>Grab Up to 50% Off On Selected Computer Gear</h1>
-    <a href="#products" class="btn dark">Buy Now</a>
-  </div>
-</section>
-
-<main>
-  <section id="products">
-    <h2>Computer Shop Products</h2>
-    <div class="grid">
-      <article class="card" data-id="1" data-name="Laptop" data-price="500">
-        <img src="shop-cart-images/laptop.jpg" alt="Laptop">
-        <div class="info"><h3>Laptop</h3><span class="price">$500</span></div>
-        <p class="desc">Fast and light for work and study</p>
-        <button class="btn add">Add to Cart</button>
-      </article>
-      <article class="card" data-id="2" data-name="Mouse" data-price="15">
-        <img src="shop-cart-images/maouse.jpg" alt="Mouse">
-        <div class="info"><h3>Mouse</h3><span class="price">$15</span></div>
-        <p class="desc">Comfortable wireless mouse</p>
-        <button class="btn add">Add to Cart</button>
-      </article>
-      <article class="card" data-id="3" data-name="Keyboard" data-price="25">
-        <img src="shop-cart-images/keyboard.jpg" alt="Keyboard">
-        <div class="info"><h3>Keyboard</h3><span class="price">$25</span></div>
-        <p class="desc">Full-size quiet-typing keyboard</p>
-        <button class="btn add">Add to Cart</button>
-      </article>
-      <article class="card" data-id="4" data-name="Headphones" data-price="40">
-        <img src="shop-cart-images/headphones.jpg" alt="Headphones">
-        <div class="info"><h3>Headphones</h3><span class="price">$40</span></div>
-        <p class="desc">Wired over-ear stereo sound</p>
-        <button class="btn add">Add to Cart</button>
-      </article>
+  <!-- 1. Top Bar -->
+  <div class="topbar">
+    <div class="topbar-inner">
+      <span>📞 +63 912 345 6789</span>
+      <span>Get 50% Off on Selected Items &nbsp;|&nbsp; <a href="#products">Shop Now</a></span>
+      <div class="topbar-right">
+        <span>Eng ▾</span>
+        <span>Location ▾</span>
+      </div>
     </div>
-  </section>
+  </div>
 
-  <section id="cart">
-    <h2>Shopping Cart</h2>
-    <p id="empty-msg">Your cart is empty.</p>
-    <ul id="cart-items"></ul>
-    <div class="total">Total: $<span id="total">0</span></div>
-  </section>
+  <!-- 2. Navbar -->
+  <header class="navbar">
+    <div class="navbar-inner">
+      <div class="nav-left">
+        <a href="#" class="logo">🛒 Shopcart</a>
+        <nav class="nav-links">
+          <a href="#products">Categories ▾</a>
+          <a href="#products">Deals</a>
+          <a href="#products">What's New</a>
+          <a href="#contact">Delivery</a>
+        </nav>
+      </div>
 
-  
+      <div class="nav-right">
+        <div class="search-box">
+          <input type="text" placeholder="Search Product" aria-label="Search Product">
+          <span class="search-icon">🔍</span>
+        </div>
+        <a href="#contact" class="nav-action">👤 Account</a>
+        <a href="#cart" class="nav-action cart-link">🛒 Cart (<span id="cart-count">0</span>)</a>
+      </div>
+    </div>
+  </header>
 
-     <section id="contact">
-    <h2>Contact Us</h2>
-    <p class="contact-msg">Have a question? Reach out to us!</p>
-    <ul class="contact-list">
-      <li>📘 Facebook: <a href="https://www.facebook.com/shopcart" target="_blank" rel="noopener">facebook.com/shopcart</a></li>
-      <li>✉️ Email: <a href="mailto:shopcart@email.com">shopcart@email.com</a></li>
-      <li>📞 Phone: <a href="tel:+639123456789">+63 912 345 6789</a></li>
-    </ul>
-  
-  </section>
-</main>
+  <main class="container">
 
-<footer id="footer">&copy; 2026 Shopcart Computer Shop &middot; All rights reserved</footer>
-<script src="script.js"></script>
+    <!-- 3. Hero Banner -->
+    <section class="hero">
+      <div class="hero-content">
+        <h1>Grab Upto 50% Off On<br>Selected Headphone</h1>
+        <a href="#products" class="hero-btn">Buy Now</a>
+      </div>
+      <div class="hero-image">
+        <img src="shop-cart-images/headphones.jpg" alt="Featured Headphones">
+      </div>
+    </section>
+
+    <!-- 4. Filter Row -->
+    <div class="filter-row">
+      <div class="filter-chips">
+        <button type="button" class="chip">Headphone Type ▾</button>
+        <button type="button" class="chip">Price ▾</button>
+        <button type="button" class="chip">Review ▾</button>
+        <button type="button" class="chip">Color ▾</button>
+        <button type="button" class="chip">Material ▾</button>
+        <button type="button" class="chip">Offer ▾</button>
+        <button type="button" class="chip">All Filters</button>
+      </div>
+      <button type="button" class="sort-btn">Sort by ▾</button>
+    </div>
+
+    <!-- 5 & 6. Section Title + Product Grid -->
+    <section id="products" class="products-section">
+      <h2 class="section-title">Computer Shop Products</h2>
+
+      <div class="product-grid">
+        <article class="card" data-id="1" data-name="Laptop" data-price="500" data-img="shop-cart-images/laptop.jpg">
+          <div class="img-box">
+            <button type="button" class="heart-btn" aria-label="Add Laptop to favorites">♡</button>
+            <img src="shop-cart-images/laptop.jpg" alt="Laptop">
+          </div>
+          <div class="card-row">
+            <h3 class="product-name">Laptop</h3>
+            <span class="product-price">$500</span>
+          </div>
+          <p class="product-desc">Fast and light for work and study</p>
+          <div class="rating">
+            <span class="stars">★★★★★</span>
+            <span class="reviews">(123)</span>
+          </div>
+          <button type="button" class="add-btn">Add to Cart</button>
+        </article>
+
+        <article class="card" data-id="2" data-name="Mouse" data-price="15" data-img="shop-cart-images/maouse.jpg">
+          <div class="img-box">
+            <button type="button" class="heart-btn" aria-label="Add Mouse to favorites">♡</button>
+            <img src="shop-cart-images/maouse.jpg" alt="Mouse">
+          </div>
+          <div class="card-row">
+            <h3 class="product-name">Mouse</h3>
+            <span class="product-price">$15</span>
+          </div>
+          <p class="product-desc">Comfortable wireless mouse</p>
+          <div class="rating">
+            <span class="stars">★★★★★</span>
+            <span class="reviews">(98)</span>
+          </div>
+          <button type="button" class="add-btn">Add to Cart</button>
+        </article>
+
+        <article class="card" data-id="3" data-name="Keyboard" data-price="25" data-img="shop-cart-images/keyboard.jpg">
+          <div class="img-box">
+            <button type="button" class="heart-btn" aria-label="Add Keyboard to favorites">♡</button>
+            <img src="shop-cart-images/keyboard.jpg" alt="Keyboard">
+          </div>
+          <div class="card-row">
+            <h3 class="product-name">Keyboard</h3>
+            <span class="product-price">$25</span>
+          </div>
+          <p class="product-desc">Full-size quiet-typing keyboard</p>
+          <div class="rating">
+            <span class="stars">★★★★★</span>
+            <span class="reviews">(76)</span>
+          </div>
+          <button type="button" class="add-btn">Add to Cart</button>
+        </article>
+
+        <article class="card" data-id="4" data-name="Headphones" data-price="40" data-img="shop-cart-images/headphones.jpg">
+          <div class="img-box">
+            <button type="button" class="heart-btn" aria-label="Add Headphones to favorites">♡</button>
+            <img src="shop-cart-images/headphones.jpg" alt="Headphones">
+          </div>
+          <div class="card-row">
+            <h3 class="product-name">Headphones</h3>
+            <span class="product-price">$40</span>
+          </div>
+          <p class="product-desc">Wired over-ear stereo sound</p>
+          <div class="rating">
+            <span class="stars">★★★★★</span>
+            <span class="reviews">(210)</span>
+          </div>
+          <button type="button" class="add-btn">Add to Cart</button>
+        </article>
+      </div>
+    </section>
+
+    <!-- 7. Shopping Cart Section -->
+    <section id="cart" class="cart-section">
+      <h2>Shopping Cart</h2>
+      <p id="empty-msg">Your cart is empty.</p>
+      <ul id="cart-items"></ul>
+      <div class="cart-total">Total: $<span id="total">0</span></div>
+    </section>
+
+    <!-- 8. Contact Section -->
+    <section id="contact" class="contact-section">
+      <h2>Contact Us</h2>
+      <p class="contact-msg">Have a question? Reach out to us!</p>
+      <div class="contact-row">
+        <div class="contact-item">
+          📘 Facebook: <a href="https://facebook.com/shopcart" target="_blank" rel="noopener noreferrer">facebook.com/shopcart</a>
+        </div>
+        <div class="contact-item">
+          ✉️ Email: <a href="mailto:shopcart@email.com">shopcart@email.com</a>
+        </div>
+        <div class="contact-item">
+          📞 Phone: <a href="tel:+639123456789">+63 912 345 6789</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 9. Footer -->
+  <footer class="footer">
+    © 2026 Shopcart Computer Shop · All rights reserved
+  </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
